@@ -62,7 +62,3 @@ Jest to jednak wyłącznie scenariusz przykładowy. Nie należy traktować go ja
 ## Wniosek
 
 Wstępny wynik ICE dla ArtFlow wynosi **50,4/100**, co oznacza średni potencjał projektu. Pomysł ma mocne strony w postaci jasno określonej grupy docelowej, konkretnego problemu organizacyjnego oraz możliwości stworzenia stosunkowo prostego MVP. Najważniejszym kolejnym krokiem powinno być sprawdzenie, czy malarze tworzący obrazy na indywidualne zamówienie rzeczywiście potrzebują takiego rozwiązania i czy chcieliby z niego korzystać. Dopiero wyniki tej walidacji pozwolą wiarygodnie podnieść ocenę Confidence i ponownie obliczyć ICE.
-
----
-
-*Uwaga metodologiczna: oceny ICE są wstępnymi szacunkami, a nie obiektywnym pomiarem. Przyjęte progi High/Medium/Low służą do interpretacji wyniku w ramach tej analizy i mogą zostać dostosowane do wymagań projektu.*
