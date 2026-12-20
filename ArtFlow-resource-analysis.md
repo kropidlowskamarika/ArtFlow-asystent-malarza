@@ -25,7 +25,7 @@ Analiza uwzględnia wcześniejsze ustalenia z etapów ICP-Persona, Jobs to Be Do
 | Rynek początkowy | Polska |
 | Rola AI | Dodatkowa funkcjonalność po walidacji MVP |
 
-Podstawą analizy jest przygotowany wcześniej dokument MVP Scoping oraz [procedura Resource Analysis z repozytorium SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/resource-analysis.md). Nie udało się ponownie odczytać tego pliku z GitHuba, dlatego nie można zagwarantować dokładnej zgodności wszystkich sekcji z jego aktualną wersją.
+Podstawą analizy jest przygotowany wcześniej dokument MVP Scoping oraz [procedura Resource Analysis z repozytorium SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/resource-analysis.md).
 
 ## 3. Human Resources – zasoby ludzkie
 
@@ -45,14 +45,6 @@ ArtFlow jest projektem o stosunkowo niewielkim zakresie, dlatego wstępnie zakł
 | Customer Support | Obsługa zgłoszeń użytkowników | Nie |
 
 W początkowym etapie wszystkie powyższe role mogą być pełnione przez twórcę aplikacji, przy wykorzystaniu gotowych narzędzi i wsparcia AI. W razie problemów z bezpieczeństwem danych, płatnościami lub formalnościami związanymi z komercyjnym wdrożeniem warto przewidzieć możliwość skorzystania z konsultacji specjalistycznej.
-
-### Przewaga twórcy ArtFlow – znajomość grupy docelowej
-
-Istotnym zasobem jest doświadczenie twórczyni projektu związane z działalnością artystyczną. Jako malarka może spojrzeć na aplikację z perspektywy potencjalnego użytkownika i lepiej zrozumieć specyfikę obsługi indywidualnych zamówień.
-
-Dodatkowo doświadczenia związane z wystawami, mediami społecznościowymi oraz kontaktami ze środowiskiem artystycznym mogą ułatwić dotarcie do pierwszych testerów.
-
-Jest to potencjalna przewaga określana jako **Founder-Market Fit**, czyli dopasowanie kompetencji i doświadczenia twórcy do rynku, na którym rozwijany jest produkt. Nie zastępuje ona jednak badań z innymi malarzami.
 
 ## 4. Skills Audit – analiza wymaganych kompetencji
 
@@ -534,20 +526,5 @@ Najważniejszą przewagą projektu jest znajomość specyfiki działalności art
 Największym wyzwaniem pozostaje natomiast odpowiednie zarządzanie czasem, zdobycie niezbędnych kompetencji technicznych i pogodzenie procesu tworzenia aplikacji z jej walidacją oraz późniejszym utrzymaniem.
 
 **Rekomendacja: rozpocząć realizację ArtFlow jako niskokosztowego projektu akademickiego, a inwestowanie w płatną infrastrukturę i rozbudowę funkcjonalności uzależnić od wyników pierwszych testów z malarzami.**
-
----
-
-**Ograniczenia analizy:** czas realizacji, prognozowane zużycie zasobów, wartość pracy własnej i punktacja wykonalności są szacunkami projektowymi. Ceny głównych usług infrastrukturalnych zweryfikowano podczas wcześniejszej analizy, natomiast dokument resource-analysis.md oraz aktualna zawartość repozytorium ArtFlow nie były dostępne do ponownego odczytu. Analizę oparto na wcześniejszych ustaleniach i dokumencie MVP Scoping. Dokument odtwarza poprzednią analizę w formacie Markdown: elementy interaktywne zastąpiono tabelami, wzorami i przykładami. Przy tworzeniu tego pliku nie przeprowadzano ponownego audytu repozytoriów ani cenników.
-
-### Materiały odniesienia
-
-- [Repozytorium projektu ArtFlow](https://github.com/kropidlowskamarika/ArtFlow-asystent-malarza/tree/main)
-- [Resource Analysis – SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/resource-analysis.md)
-- [Vercel Pricing](https://vercel.com/pricing)
-- [Vercel Terms of Service](https://vercel.com/legal/terms)
-- [Supabase Pricing](https://supabase.com/pricing)
-- [Resend Pricing](https://resend.com/pricing)
-- [Stripe Payments Pricing](https://stripe.com/en-pl/payments/pricing)
-- [Stripe Billing Pricing](https://stripe.com/en-pl/billing/subscriptions/pricing)
 
 **Kolejny rekomendowany etap: Tech Stack Audit** – szczegółowa ocena technologii pod kątem kosztów, możliwości technicznych i łatwości samodzielnej implementacji ArtFlow.
