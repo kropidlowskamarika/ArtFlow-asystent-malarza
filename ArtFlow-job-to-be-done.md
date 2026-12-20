@@ -1,4 +1,4 @@
-# ArtFlow – analiza Jobs to Be Done (JTBD)
+# ArtFlow – analiza Job to Be Done (JTBD)
 
 ## 1. Cel analizy
 
