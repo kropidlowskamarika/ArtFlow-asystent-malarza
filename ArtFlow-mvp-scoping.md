@@ -604,15 +604,3 @@ Decyzja nie powinna opierać się wyłącznie na pojedynczym wskaźniku uzyskany
 ## 24. Wnioski końcowe
 
 Analiza MVP Scoping wskazuje, że pierwsza wersja ArtFlow powinna koncentrować się na rozwiązaniu jednego konkretnego problemu, jakim jest organizacja procesu realizacji indywidualnych zamówień malarskich. Podstawowe funkcjonalności aplikacji powinny umożliwiać zarządzanie klientami, zapisywanie szczegółów zamówień, przechowywanie materiałów referencyjnych oraz kontrolowanie terminów i statusów realizacji.
-
-Funkcjonalności związane ze sztuczną inteligencją, mediami społecznościowymi, automatyzacją oraz zaawansowaną analizą działalności powinny być wdrażane dopiero po potwierdzeniu wartości biznesowej podstawowej wersji produktu.
-
-Najważniejszym celem MVP nie jest stworzenie kompletnego asystenta malarza, lecz zweryfikowanie, czy potencjalni użytkownicy dostrzegają wystarczającą wartość w ArtFlow, aby regularnie korzystać z aplikacji i ponosić koszty subskrypcji.
-
-**Definicja MVP ArtFlow w jednym zdaniu:**
-
-> ArtFlow to aplikacja internetowa umożliwiająca malarzom tworzącym obrazy na indywidualne zamówienie zarządzanie klientami, szczegółami zleceń, materiałami referencyjnymi i terminami realizacji w jednym miejscu.
-- [Repozytorium projektu ArtFlow](https://github.com/kropidlowskamarika/ArtFlow-asystent-malarza/tree/main)
-- [MVP Scoping – SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/mvp-scoping.md)
-
-**Kolejny etap: User Journey Map** – szczegółowa analiza ścieżki użytkownika, jego interakcji z aplikacją oraz potencjalnych trudności na poszczególnych etapach korzystania z ArtFlow.
