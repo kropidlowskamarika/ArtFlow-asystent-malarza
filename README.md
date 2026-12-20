@@ -1,20 +1,35 @@
 # aplikacja
 
-## ArtFlow
+ArtFlow - Platforma internetowa do zarządzania indywidualnymi zamówieniami na obrazy
 
-ArtFlow to aplikacja internetowa dla malarzy tradycyjnych, którzy tworzą obrazy na zamówienie i chcą uporządkować obsługę klientów oraz realizację zleceń.
+## 1. Czym będzie ArtFlow?
+ArtFlow będzie aplikacją internetową przeznaczoną dla malarzy tradycyjnych, którzy tworzą obrazy na indywidualne zamówienie klientów. Jej głównym zadaniem będzie ułatwienie organizacji pracy artysty poprzez zgromadzenie wszystkich informacji dotyczących klientów, zamówień, wycen i postępów realizacji w jednym miejscu.
 
-### Grupa docelowa
+Malarze przyjmujący zamówienia często kontaktują się z klientami za pośrednictwem różnych kanałów, takich jak Instagram, Facebook, Messenger, e-mail czy telefon. W trakcie rozmów ustalają szczegóły dotyczące zamawianego obrazu, jego tematyki, techniki wykonania, wymiarów, kolorystyki, ceny i terminu realizacji. Informacje te mogą być rozproszone w wielu wiadomościach i notatkach, co utrudnia późniejsze odnalezienie ustaleń i kontrolowanie realizacji poszczególnych zleceń.
 
-- Malarze olejni, akrylowi, akwareliści i twórcy pracujący w innych tradycyjnych technikach.
-- Osoby prowadzące jednoosobową działalność artystyczną lub pracujące na własny rachunek.
-- Artyści przyjmujący indywidualne zamówienia, np. portrety, pejzaże i obrazy na prezent.
-- Osoby pozyskujące klientów przez Instagram, Facebook, własną stronę lub polecenia.
+ArtFlow ma rozwiązać ten problem poprzez stworzenie jednego, uporządkowanego miejsca do obsługi całego procesu zamówienia – od pierwszego kontaktu z klientem aż do ukończenia i przekazania obrazu.
 
-### Problem
+Aplikacja będzie pełnić funkcję osobistego asystenta organizacyjnego malarza. Nie będzie służyć do tworzenia obrazów ani zastępować komunikacji z klientami. Jej zadaniem będzie przede wszystkim wspieranie artysty w zarządzaniu jego pracą.
 
-Informacje dotyczące zamówień są rozproszone w wiadomościach, e-mailach, notatkach i plikach. Artyście może być trudno kontrolować ustalenia z klientami, terminy, wyceny i postępy realizacji zleceń.
+## 2. Dla kogo będzie przeznaczona strona?
+Główną grupą docelową będą malarze tradycyjni tworzący obrazy na indywidualne zamówienie.
 
+Z aplikacji będą mogli korzystać między innymi:
+
+malarze tworzący portrety na podstawie fotografii;
+artyści wykonujący obrazy olejne i akrylowe;
+akwareliści przyjmujący indywidualne zamówienia;
+malarze tworzący pejzaże i obrazy przedstawiające konkretne miejsca;
+artyści wykonujący obrazy na prezent lub specjalne okazje.
+
+ArtFlow będzie szczególnie przydatny dla osób prowadzących jednoosobową działalność artystyczną, które samodzielnie zajmują się kontaktem z klientami, wyceną, realizacją i rozliczaniem zamówień.
+
+## 3. Jak będzie działać ArtFlow?
+Klient kontaktuje się z malarzem przez stronę ArtFlow i pyta o możliwość wykonania portretu na podstawie przesłanego zdjęcia. Artysta ustala z nim format obrazu, technikę, kolorystykę, cenę oraz termin wykonania.
+Zamiast zapisywać te informacje w kilku różnych miejscach, malarz loguje się do ArtFlow i tworzy nowe zamówienie. Uzupełnia dane klienta, opisuje oczekiwania dotyczące obrazu, dodaje zdjęcie referencyjne i ustala cenę.
+Zamówienie pojawia się na panelu głównym. W trakcie pracy artysta aktualizuje jego status, dodaje notatki i kontroluje termin realizacji. Po ukończeniu obrazu oznacza zamówienie jako zakończone.
+
+Dzięki temu wszystkie najważniejsze informacje są dostępne w jednym miejscu.
 ### Przykładowy proces zamówienia
 
 1. **Klient kontaktuje się z malarzem** i pyta o wykonanie obrazu na podstawie zdjęcia.
