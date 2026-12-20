@@ -1,6 +1,6 @@
-# ArtFlow -- analiza GTM Strategy (Go-To-Market)
+# ArtFlow - analiza GTM Strategy (Go-To-Market)
 
-## 1. Preflight -- podstawowe założenia
+## 1. Preflight - podstawowe założenia
 
 Najważniejsza decyzja strategiczna: **ArtFlow nie powinien być promowany
 jako kolejny program do zarządzania zadaniami, ale jako osobisty
@@ -35,9 +35,9 @@ obrazów.
                                       obsługi zamówień w jednym miejscu
   -----------------------------------------------------------------------
 
-**Cel GTM -- propozycja:**
+**Cel GTM - propozycja:**
 
-Pozyskanie pierwszych 10--20 malarzy, którzy przetestują ArtFlow i
+Pozyskanie pierwszych 10-20 malarzy, którzy przetestują ArtFlow i
 przekażą informacje zwrotne dotyczące jego funkcjonalności w ciągu
 pierwszych trzech miesięcy od uruchomienia wersji testowej.
 
@@ -45,9 +45,9 @@ To cel pilotażowy, a nie prognoza sprzedaży. Na tym etapie ważniejsze od
 przychodów będzie sprawdzenie, czy aplikacja rzeczywiście rozwiązuje
 problem użytkowników.
 
-## 2. Faza badawcza -- ICP, JTBD i Value Hypothesis
+## 2. Faza badawcza - ICP, JTBD i Value Hypothesis
 
-### 2.1. ICP -- idealny klient
+### 2.1. ICP - idealny klient
 
 ICP (Ideal Customer Profile) określa profil użytkownika, który ma
 największą szansę odnieść korzyść z korzystania z produktu.
@@ -75,7 +75,7 @@ wyłącznie obrazy do własnego portfolio, bez przyjmowania zamówień,
 prawdopodobnie nie będą odczuwały wystarczającej potrzeby korzystania z
 aplikacji.
 
-### 2.2. JTBD -- Jobs To Be Done
+### 2.2. JTBD - Jobs To Be Done
 
 JTBD pozwala określić, jakie zadanie użytkownik chce wykonać przy pomocy
 produktu.
@@ -109,7 +109,7 @@ Główne zadanie użytkownika można przedstawić następująco:
 ArtFlow powinien wyróżniać się tym, że będzie uwzględniał specyfikę
 pracy malarza, a nie tylko ogólne zarządzanie zadaniami.
 
-### 2.3. Value Hypothesis -- hipoteza wartości
+### 2.3. Value Hypothesis - hipoteza wartości
 
 Zakładamy, że malarze przyjmujący indywidualne zamówienia potrzebują
 narzędzia, które pozwoli im ograniczyć czas poświęcany na organizowanie
@@ -132,11 +132,11 @@ Należy je ustalić na podstawie testów z rzeczywistymi użytkownikami.
 
 ## 3. Pozycjonowanie i Messaging
 
-### 3.1. One-liner -- główny komunikat
+### 3.1. One-liner - główny komunikat
 
 Propozycja:
 
-**ArtFlow -- uporządkuj swoje zamówienia na obrazy i zarządzaj całą
+**ArtFlow - uporządkuj swoje zamówienia na obrazy i zarządzaj całą
 pracą artystyczną w jednym miejscu.**
 
 Alternatywna wersja bardziej bezpośrednia:
@@ -149,14 +149,14 @@ codziennej pracy artysty.
 
 ### 3.2. Trzy kluczowe korzyści
 
-1.  **Wszystkie informacje w jednym miejscu** -- dane klientów,
+1.  **Wszystkie informacje w jednym miejscu** - dane klientów,
     szczegóły zamówień, zdjęcia referencyjne i ustalenia.
-2.  **Kontrola nad realizacją** -- możliwość śledzenia statusów zamówień
+2.  **Kontrola nad realizacją** - możliwość śledzenia statusów zamówień
     i terminów wykonania.
-3.  **Więcej czasu na malowanie** -- mniej chaosu organizacyjnego i
+3.  **Więcej czasu na malowanie** - mniej chaosu organizacyjnego i
     konieczności przeszukiwania wielu rozmów.
 
-### 3.3. Proof & Trust -- budowanie wiarygodności
+### 3.3. Proof & Trust - budowanie wiarygodności
 
 Ponieważ ArtFlow będzie nowym produktem, początkowo nie będzie posiadał
 opinii klientów ani rozbudowanych studiów przypadku.
@@ -181,7 +181,7 @@ W przypadku ArtFlow nie rekomenduję rozpoczynania od płatnych reklam.
 Produkt jest skierowany do dość wąskiej grupy odbiorców, dlatego na
 początku korzystniejsze będzie bezpośrednie dotarcie do malarzy.
 
-### Priorytet wysoki -- działania natychmiastowe
+### Priorytet wysoki - działania natychmiastowe
 
   -----------------------------------------------------------------------
   Kanał                               Sposób wykorzystania
@@ -206,7 +206,7 @@ Pozwalają dotrzeć do osób, które rzeczywiście wykonują obrazy na
 zamówienie. Można również stosunkowo łatwo rozpocząć rozmowę z
 potencjalnymi użytkownikami i zaprosić ich do testowania aplikacji.
 
-### Priorytet średni -- rozwój rozpoznawalności
+### Priorytet średni - rozwój rozpoznawalności
 
   -----------------------------------------------------------------------
   Kanał                               Sposób wykorzystania
@@ -226,7 +226,7 @@ potencjalnymi użytkownikami i zaprosić ich do testowania aplikacji.
                                       w grupach skupiających twórców
   -----------------------------------------------------------------------
 
-### Priorytet długoterminowy -- skalowanie
+### Priorytet długoterminowy - skalowanie
 
   -----------------------------------------------------------------------
   Kanał                               Sposób wykorzystania
@@ -484,6 +484,3 @@ aplikacji.
 ArtFlow nie powinien konkurować wyłącznie ceną z darmowymi arkuszami
 kalkulacyjnymi czy notatnikami. Jego przewagą musi być dopasowanie do
 specyfiki zamówień malarskich.
-
-**Uwaga:** powyższa analiza jest strategią wstępną. Cele liczbowe i
-hipotezy wymagają weryfikacji w rozmowach z potencjalnymi użytkownikami.
