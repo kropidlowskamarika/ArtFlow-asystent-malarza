@@ -279,10 +279,3 @@ Udostępnienie MVP 20–30 użytkownikom i sprawdzenie, czy przynajmniej 3 osoby
 Najbardziej odpowiednim modelem wydaje się freemium z płatnymi pakietami subskrypcyjnymi. Cena powinna być powiązana z oszczędnością czasu, sprawniejszą obsługą klientów i ograniczeniem obowiązków administracyjnych. ArtFlow nie powinien pobierać prowizji od sprzedaży obrazów, ponieważ nie jest pośrednikiem transakcji.
 
 > Zacznij korzystać z ArtFlow bezpłatnie, uporządkuj swoje zamówienia i rozwijaj działalność artystyczną. Wybierz płatny pakiet dopiero wtedy, gdy potrzebujesz większych możliwości organizacji swojej pracy.
-
-## Podstawa metodyczna i ograniczenia
-
-- [Monetization Strategy – SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/monetization-strategy.md)
-- [Repozytorium ArtFlow](https://github.com/kropidlowskamarika/ArtFlow-asystent-malarza/tree/main)
-
-Ceny, limity, punktacja, koszty, prognozy i harmonogram są hipotezami wymagającymi walidacji. Pro zaplanowano po walidacji MVP. Dokument odtwarza wcześniejszą analizę w formie statycznej; interaktywne kalkulatory zastąpiono wzorami i przykładami. Repozytoriów nie weryfikowano ponownie przy tworzeniu pliku.
