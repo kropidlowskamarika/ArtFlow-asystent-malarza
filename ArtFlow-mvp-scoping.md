@@ -612,13 +612,6 @@ Najważniejszym celem MVP nie jest stworzenie kompletnego asystenta malarza, lec
 **Definicja MVP ArtFlow w jednym zdaniu:**
 
 > ArtFlow to aplikacja internetowa umożliwiająca malarzom tworzącym obrazy na indywidualne zamówienie zarządzanie klientami, szczegółami zleceń, materiałami referencyjnymi i terminami realizacji w jednym miejscu.
-
----
-
-**Ograniczenia analizy:** Zaproponowany stos technologiczny, harmonogram, model danych, zakres funkcjonalności oraz szacunek 180 godzin są wstępnymi decyzjami projektowymi. Nie uwzględniają jeszcze rzeczywistego poziomu umiejętności programisty ani wyników badań użytkowników. Świadomie pozostawiono podstawową responsywność i dostępność w MVP oraz dostosowano kryteria sprzedażowe do wcześniejszej strategii monetyzacji. Dokument odtwarza poprzednią analizę w formacie Markdown: elementy interaktywne zastąpiono tabelami, diagramami Mermaid, listami i wzorami. Repozytoriów nie weryfikowano ponownie przy tworzeniu tego pliku.
-
-**Materiały odniesienia:**
-
 - [Repozytorium projektu ArtFlow](https://github.com/kropidlowskamarika/ArtFlow-asystent-malarza/tree/main)
 - [MVP Scoping – SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/mvp-scoping.md)
 
