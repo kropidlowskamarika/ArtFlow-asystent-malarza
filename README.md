@@ -1,5 +1,24 @@
 # ArtFlow - Platforma internetowa do zarządzania indywidualnymi zamówieniami na obrazy
 
+## Spis treści
+
+- [README – opis projektu](README.md)
+- [Architektura techniczna C4](ArtFlow-architecture-c4.md)
+- [Design System – dokumentacja](ArtFlow-design-system.md)
+- [Design System – plansza wizualna](ArtFlow-design-system.png)
+- [GTM Strategy](ArtFlow-gtm-strategy.md)
+- [ICE Ranking](ArtFlow-ice-ranking.md)
+- [ICP-Persona](ArtFlow-icp-persona.md)
+- [Job to Be Done (JTBD)](ArtFlow-job-to-be-done.md)
+- [Kill the Idea – analiza ryzyk](ArtFlow-kill-the-idea.md)
+- [Monetization Strategy](ArtFlow-monetization-strategy.md)
+- [MVP Scoping](ArtFlow-mvp-scoping.md)
+- [Resource Analysis](ArtFlow-resource-analysis.md)
+- [Tech Stack Audit](ArtFlow-tech-stack-audit.md)
+- [User Journey Map](ArtFlow-user-journey-map.md)
+- [Person](person.md)
+
+
 ## 1. Czym będzie ArtFlow?
 
 ArtFlow będzie aplikacją internetową przeznaczoną dla malarzy tradycyjnych, którzy tworzą obrazy na indywidualne zamówienie klientów. Głównym zadaniem aplikacji będzie ułatwienie organizacji pracy artysty poprzez zgromadzenie informacji o klientach, zamówieniach, wycenach i postępach realizacji w jednym miejscu.
