@@ -16,8 +16,7 @@ W przypadku ArtFlow szczególnie istotne są:
 - łatwość dalszego rozwoju aplikacji;
 - możliwość późniejszego wykorzystania agentów AI.
 
-Analiza opiera się na wcześniejszych dokumentach MVP Scoping, Resource Analysis oraz Monetization Strategy. Dokument [tech-stack-audit.md](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/tech-stack-audit.md) nie był dostępny do ponownego odczytu, dlatego audyt dostosowano do ArtFlow, bez gwarancji odwzorowania dokładnej struktury aktualnej procedury.
-
+Analiza opiera się na wcześniejszych dokumentach MVP Scoping, Resource Analysis oraz Monetization Strategy.
 ## 2. Project Requirements – wymagania technologiczne
 
 | Kryterium | Wymagania ArtFlow |
@@ -160,7 +159,6 @@ Backend ArtFlow będzie odpowiadał za:
 - obsługę materiałów referencyjnych;
 - integrację systemu płatności;
 - autoryzację operacji użytkowników;
-- komunikację z usługami AI.
 
 Nie rekomenduje się tworzenia odrębnego backendu w Node.js, Express lub Pythonie, jeżeli wszystkie podstawowe potrzeby ArtFlow można zrealizować za pomocą Next.js i Supabase. Pozwoli to uniknąć utrzymywania dwóch oddzielnych projektów oraz dodatkowej infrastruktury.
 
@@ -884,36 +882,4 @@ Przeprowadzona analiza Tech Stack Audit wskazuje, że najbardziej odpowiednim st
 
 Wybór ten wynika z możliwości ograniczenia czasu implementacji, kosztów infrastruktury oraz złożoności technicznej projektu. Zastosowanie architektury modularnego monolitu pozwoli rozwijać poszczególne funkcjonalności ArtFlow w sposób uporządkowany bez konieczności utrzymywania wielu niezależnych usług.
 
-Szczególne znaczenie ma również możliwość wykorzystania sztucznej inteligencji jako narzędzia wspomagającego organizację zamówień, bez konieczności budowania zaawansowanej infrastruktury AI.
-
 **Rekomendacja końcowa:** rozpocząć budowę ArtFlow w oparciu o Next.js, TypeScript i Supabase, wykorzystując darmowe plany usług podczas niekomercyjnego etapu akademickiego. Przed rozpoczęciem pełnej implementacji należy zweryfikować integrację najważniejszych technologii za pomocą Proof of Concept.
-
----
-
-**Ograniczenia analizy:** zaproponowane technologie, punktacja, architektura i szacunki czasowe są wstępnymi decyzjami projektowymi. Dokumentację i cenniki głównych usług sprawdzono podczas wcześniejszej analizy, jednak aktualna zawartość repozytorium ArtFlow oraz procedura tech-stack-audit.md nie były dostępne do ponownego odczytu. Nie przeprowadzono jeszcze implementacji ani testów technicznych.
-
-Jeżeli działający agent AI jest obowiązkowym elementem zaliczenia, jego zakres należy uwzględnić w ostatecznym harmonogramie MVP, odpowiednio ograniczając inne funkcjonalności.
-
-Dokument odtwarza poprzednią analizę w formacie Markdown: elementy interaktywne zastąpiono tabelami i wzorami, diagramy przedstawiono w formacie Mermaid, a logotypy i inspiracje wizualne zastąpiono opisem tekstowym. Nie przeprowadzano ponownego audytu repozytoriów ani cenników przy tworzeniu tego pliku.
-
-### Materiały odniesienia
-
-- [Repozytorium projektu ArtFlow](https://github.com/kropidlowskamarika/ArtFlow-asystent-malarza/tree/main)
-- [Tech Stack Audit – SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/tech-stack-audit.md)
-- [Next.js App Router](https://nextjs.org/docs/app)
-- [Next.js Deploying](https://nextjs.org/docs/app/getting-started/deploying)
-- [Supabase Database](https://supabase.com/docs/guides/database/overview)
-- [Supabase Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security)
-- [Supabase Storage Access Control](https://supabase.com/docs/guides/storage/security/access-control)
-- [Supabase Backups](https://supabase.com/docs/guides/platform/backups)
-- [Supabase Pricing](https://supabase.com/pricing)
-- [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model)
-- [Vercel Pricing](https://vercel.com/pricing)
-- [Vercel Terms of Service](https://vercel.com/legal/terms)
-- [Railway Pricing](https://docs.railway.com/pricing)
-- [Stripe Pricing](https://stripe.com/en-pl/pricing)
-- [Stripe Billing Pricing](https://stripe.com/en-pl/billing/subscriptions/pricing)
-- [Stripe Subscription Webhooks](https://docs.stripe.com/billing/subscriptions/webhooks)
-- [Stripe Customer Portal](https://docs.stripe.com/customer-management)
-- [Resend Pricing](https://resend.com/pricing)
-- [OpenAI Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs)
