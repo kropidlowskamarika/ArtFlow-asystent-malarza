@@ -521,6 +521,7 @@ Ocena nie stanowi jednak potwierdzenia dostępności budżetu ani kompetencji te
 Analiza Resource Analysis wskazuje, że ArtFlow jest projektem potencjalnie możliwym do zrealizowania przez jednego programistę, bez konieczności zatrudniania dodatkowego zespołu i ponoszenia wysokich początkowych kosztów finansowych. Wykorzystanie gotowych bibliotek programistycznych, zarządzanych usług infrastrukturalnych oraz ograniczenie zakresu MVP pozwalają zmniejszyć zarówno nakład pracy, jak i złożoność techniczną aplikacji.
 
 Najważniejszą przewagą projektu jest jego precyzyjne ukierunkowanie na potrzeby malarzy tradycyjnych realizujących indywidualne zamówienia. Koncentracja na jednym konkretnym problemie, jakim jest rozproszenie informacji dotyczących klientów i zleceń, pozwala ograniczyć zakres funkcjonalny aplikacji, zmniejszyć zapotrzebowanie na zasoby oraz szybciej zweryfikować jej rzeczywistą wartość dla użytkowników.
+
 Największym wyzwaniem pozostaje natomiast odpowiednie zarządzanie czasem, zdobycie niezbędnych kompetencji technicznych i pogodzenie procesu tworzenia aplikacji z jej walidacją oraz późniejszym utrzymaniem.
 
 **Rekomendacja: rozpocząć realizację ArtFlow jako niskokosztowego projektu akademickiego, a inwestowanie w płatną infrastrukturę i rozbudowę funkcjonalności uzależnić od wyników pierwszych testów z malarzami.**
