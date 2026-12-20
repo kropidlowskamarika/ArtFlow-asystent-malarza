@@ -1,7 +1,5 @@
 # ArtFlow – analiza User Journey Map
 
-Analizę opracowano na podstawie dokumentu [User Journey Map – SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/user-journey-map.md) oraz dokumentacji w [repozytorium ArtFlow](https://github.com/kropidlowskamarika/ArtFlow-asystent-malarza/tree/main), uwzględniając wcześniejsze analizy ICP-Persona, Jobs to Be Done, GTM Strategy, Monetization Strategy i MVP Scoping.
-
 ## 1. Cel analizy
 
 Celem User Journey Map jest zaprojektowanie ścieżki użytkownika ArtFlow od pierwszego kontaktu z aplikacją, poprzez rejestrację i doświadczenie rzeczywistej wartości produktu, aż do regularnego korzystania z systemu i ewentualnego wykupienia płatnej subskrypcji.
@@ -786,11 +784,6 @@ Analiza User Journey Map wskazuje, że największym potencjałem ArtFlow jest mo
 Największym wyzwaniem będzie przekonanie użytkowników, że przeniesienie informacji dotyczących zamówień do ArtFlow nie stanowi dodatkowego obowiązku, ale pozwala ograniczyć przyszłą pracę administracyjną.
 
 Rekomenduje się zachowanie prostego procesu rejestracji, ograniczenie liczby obowiązkowych pól oraz umożliwienie tworzenia klienta bezpośrednio w formularzu zamówienia. To niewielkie zmiany względem wcześniejszych założeń MVP, które mogą istotnie poprawić pierwsze doświadczenie użytkownika.
-
-Przyjęto również, zgodnie z wcześniejszymi analizami biznesowymi, że w MVP kontakt z klientem odbywa się poza ArtFlow. W README repozytorium znajduje się wzmianka o kontakcie przez samą platformę, jednak wdrożenie osobnego komunikatora nie jest konieczne do realizacji głównej wartości produktu.
-
-Wszystkie metryki czasowe, oceny i wskaźniki konwersji pozostają hipotezami do zweryfikowania po wdrożeniu aplikacji.
-
 **Najważniejsza zasada projektowania ścieżki użytkownika ArtFlow:**
 
 > Malarz powinien korzystać z ArtFlow nie dlatego, że chce zarządzać zamówieniami, lecz dlatego, że chce mieć więcej czasu na malowanie.
