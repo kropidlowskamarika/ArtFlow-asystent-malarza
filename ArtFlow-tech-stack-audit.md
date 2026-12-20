@@ -14,7 +14,6 @@ W przypadku ArtFlow szczególnie istotne są:
 - bezpieczeństwo danych klientów i materiałów referencyjnych;
 - możliwość wdrożenia modelu subskrypcyjnego;
 - łatwość dalszego rozwoju aplikacji;
-- możliwość późniejszego wykorzystania agentów AI.
 
 Analiza opiera się na wcześniejszych dokumentach MVP Scoping, Resource Analysis oraz Monetization Strategy.
 ## 2. Project Requirements – wymagania technologiczne
@@ -32,7 +31,6 @@ Analiza opiera się na wcześniejszych dokumentach MVP Scoping, Resource Analysi
 | Model biznesowy | Freemium |
 | Pierwsi testerzy | 10–20 osób |
 | Rynek początkowy | Polska |
-| AI | Dodatkowe wsparcie organizacji zamówień |
 | Integracja z social media | Poza podstawowym zakresem MVP |
 
 ArtFlow nie wymaga infrastruktury przeznaczonej do obsługi milionów użytkowników, rozbudowanych mikroserwisów, samodzielnego trenowania modeli AI ani przetwarzania danych w czasie rzeczywistym.
@@ -261,8 +259,6 @@ W MVP system powinien obsługiwać:
 - zarządzanie sesją użytkownika;
 - ochronę podstron dostępnych wyłącznie po zalogowaniu.
 
-Logowanie przez Google można wdrożyć w kolejnej aktualizacji.
-
 Istotne znaczenie ma połączenie Supabase Auth z mechanizmem Row Level Security (RLS), który pozwala definiować zasady dostępu do poszczególnych rekordów bazy danych. Przykładowo malarz A nie powinien móc wyświetlić zamówień malarza B, nawet jeżeli zna identyfikator takiego zamówienia.
 
 Źródło: [Supabase Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security).
@@ -413,71 +409,7 @@ W wersji komercyjnej należy skonfigurować własną domenę nadawczą oraz odpo
 
 Źródło: [Resend Pricing](https://resend.com/pricing).
 
-## 13. AI Audit – wybór technologii sztucznej inteligencji
-
-Zgodnie z założeniami ArtFlow sztuczna inteligencja ma wspomagać organizację działalności malarza, a nie zastępować jego pracę twórczą.
-
-### Porównanie rozwiązań AI
-
-| Rozwiązanie | Charakterystyka | Dopasowanie |
-|---|---|---:|
-| OpenAI API | Integracja modelu językowego z aplikacją | 9/10 |
-| Google Gemini API | Alternatywny dostawca modeli językowych | 8/10 |
-| Anthropic API | Alternatywne modele do przetwarzania tekstu | 8/10 |
-| Lokalne modele językowe | Większa kontrola nad infrastrukturą, dodatkowe wymagania sprzętowe | 5/10 |
-| Samodzielne trenowanie modelu | Bardzo wysokie koszty i złożoność | 1/10 |
-
-### Rekomendowany agent AI: asystent tworzenia zamówień
-
-Ponieważ ArtFlow jest projektem na zajęcia związane z tworzeniem aplikacji wykorzystujących agentów AI, proponuje się przewidzieć jedną konkretną funkcję agenta, która rozwiązuje rzeczywisty problem użytkownika.
-
-Malarz wkleja wiadomość otrzymaną od klienta, a agent identyfikuje najważniejsze informacje, sprawdza ich kompletność i przygotowuje projekt zamówienia.
-
-**Przykładowa wiadomość otrzymana od klienta:**
-
-> Dzień dobry! Chciałabym zamówić portret rodzinny w technice olejnej, w rozmiarze 50 × 70 cm. Potrzebuję go na 15 marca. Zależy mi na jasnym tle, a budżet to 800 zł.
-
-**Projekt karty zamówienia przygotowany przez agenta:**
-
-| Pole | Rozpoznana wartość |
-|---|---|
-| Nazwa | Portret rodzinny |
-| Technika | Olej |
-| Wymiary | 50 × 70 cm |
-| Budżet klienta | 800 zł |
-| Termin | 15 marca – rok do potwierdzenia |
-| Wymagania | Jasne tło |
-| Status | Projekt zamówienia |
-
-**Brakujące informacje:**
-
-- Dane kontaktowe klienta.
-- Rok realizacji zamówienia.
-- Zdjęcia referencyjne.
-- Ostateczna uzgodniona cena.
-
-Agent przygotowuje projekt. Malarz sprawdza informacje i zatwierdza zapis.
-
-Technicznie warto skorzystać ze struktury JSON o ściśle określonych polach, zamiast polegać na dowolnej tekstowej odpowiedzi modelu. OpenAI API udostępnia Structured Outputs, które umożliwia określenie oczekiwanego schematu odpowiedzi. Nadal konieczna jest walidacja poprawności biznesowej wygenerowanych danych.
-
-Źródło: [OpenAI Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs).
-
-Jeżeli wymagany jest rzeczywisty agent, a nie jedynie generator odpowiedzi, należy wyposażyć go w ograniczone narzędzia, np. sprawdzanie kompletności zamówienia i przygotowanie projektu rekordu do zapisu po zatwierdzeniu przez użytkownika.
-
-### Funkcjonalności AI przewidziane do dalszego rozwoju
-
-| Funkcjonalność | Priorytet |
-|---|---|
-| Agent porządkujący ustalenia klienta | Wysoki, jeśli AI jest wymogiem zaliczenia |
-| Generowanie opisów ukończonych obrazów | Średni |
-| Pomoc w przygotowaniu ofert | Średni |
-| Generowanie propozycji treści na Instagram | Średni |
-| Analiza statystyk działalności artysty | Niski |
-| Automatyczne generowanie obrazów | Wykluczone |
-
-Nie rekomenduje się wdrażania rozbudowanych frameworków wieloagentowych, wektorowej bazy danych ani samodzielnego trenowania modeli na początkowym etapie.
-
-## 14. Security Audit – bezpieczeństwo aplikacji
+## 13. Security Audit – bezpieczeństwo aplikacji
 
 ArtFlow będzie przechowywał dane kontaktowe klientów, szczegóły zamówień, zdjęcia oraz informacje dotyczące subskrypcji. Bezpieczeństwo musi stanowić integralną część MVP.
 
@@ -510,7 +442,7 @@ W przypadku Supabase należy pamiętać, że automatyczne kopie zapasowe bazy da
 - Informacje o płatnościach nie mogą być modyfikowane bezpośrednio przez użytkownika.
 - Dane klientów nie powinny być automatycznie przesyłane do modeli AI bez odpowiednich podstaw i zabezpieczeń.
 
-## 15. Testing Audit – wybór narzędzi testowych
+## 14. Testing Audit – wybór narzędzi testowych
 
 | Narzędzie | Przeznaczenie |
 |---|---|
@@ -542,7 +474,7 @@ W przypadku Supabase należy pamiętać, że automatyczne kopie zapasowe bazy da
 
 Nie jest konieczne osiąganie stuprocentowego pokrycia kodu testami, jednak wszystkie podstawowe funkcjonalności i mechanizmy bezpieczeństwa powinny być sprawdzone przed wdrożeniem.
 
-## 16. DevOps Audit – proces rozwoju i wdrażania aplikacji
+## 15. DevOps Audit – proces rozwoju i wdrażania aplikacji
 
 ArtFlow będzie rozwijany w repozytorium GitHub, które powinno pełnić zarówno funkcję przechowywania kodu, jak i dokumentacji projektowej.
 
@@ -572,7 +504,7 @@ flowchart TD
 
 Środowiska testowe nie powinny korzystać z rzeczywistych danych klientów. W miarę możliwości powinny posiadać oddzielną bazę danych, osobne klucze i testową konfigurację Stripe.
 
-## 17. Project Structure – struktura repozytorium
+## 16. Project Structure – struktura repozytorium
 
 Po rozpoczęciu programowania proponuje się uporządkować repozytorium ArtFlow w następujący sposób:
 
@@ -637,7 +569,7 @@ Struktura pozwala wyraźnie oddzielić dokumentację biznesową od właściwego 
 
 Jest to propozycja przyszłej organizacji repozytorium, a nie opis jego obecnego stanu.
 
-## 18. Alternative Tech Stacks – porównanie alternatywnych stosów technologicznych
+## 17. Alternative Tech Stacks – porównanie alternatywnych stosów technologicznych
 
 ### Wariant A – Next.js + Supabase
 
@@ -685,7 +617,7 @@ Wynik ważony stanowi sumę iloczynów oceny każdego kryterium i przypisanej mu
 
 Punktacja ma charakter ekspercki. Została opracowana na potrzeby ArtFlow i nie stanowi wyników testów wydajności technologii ani obiektywnego rankingu wszystkich dostępnych rozwiązań.
 
-## 19. Cost Audit – analiza kosztów technologicznych
+## 18. Cost Audit – analiza kosztów technologicznych
 
 | Technologia | Prototyp akademicki | Wersja komercyjna |
 |---|---:|---:|
@@ -724,7 +656,7 @@ Przyjęty kurs budżetowy: 1 USD = 4 PLN. Kwoty nie uwzględniają podatków, pr
 
 Rekomendowany stos technologiczny jest zgodny z budżetem przyjętym w Resource Analysis, wynoszącym około 220 zł miesięcznie dla początkowej wersji komercyjnej bez AI. Nie spełnia jednak pierwotnego celu utrzymania infrastruktury poniżej 20 USD miesięcznie.
 
-## 20. Scalability Audit – możliwości skalowania
+## 19. Scalability Audit – możliwości skalowania
 
 Architektura ArtFlow powinna umożliwiać rozwój produktu bez konieczności jego całkowitego przepisywania.
 
@@ -750,7 +682,7 @@ Przedziały stanowią proponowane etapy planowania, a nie potwierdzoną wydajno�
 
 Nie należy rozbudowywać architektury na podstawie hipotetycznych scenariuszy masowego zainteresowania aplikacją.
 
-## 21. Vendor Lock-In – uzależnienie od dostawców
+## 20. Vendor Lock-In – uzależnienie od dostawców
 
 | Technologia | Poziom zależności | Sposób ograniczenia |
 |---|---|---|
@@ -765,7 +697,7 @@ Nie należy rozbudowywać architektury na podstawie hipotetycznych scenariuszy m
 
 Wykorzystanie PostgreSQL jest szczególnie korzystne ze względu na możliwość przeniesienia właściwych danych biznesowych do innej infrastruktury. Migracja kont użytkowników i aktywnych subskrypcji będzie jednak wymagała dodatkowego planowania.
 
-## 22. Technical Debt – minimalizacja długu technologicznego
+## 21. Technical Debt – minimalizacja długu technologicznego
 
 Dług technologiczny powstaje wtedy, gdy decyzje przyspieszające budowę aplikacji prowadzą do trudności w jej późniejszym utrzymaniu i rozwoju.
 
@@ -789,7 +721,7 @@ Dług technologiczny powstaje wtedy, gdy decyzje przyspieszające budowę aplika
 - Brak walidacji danych.
 - Zapisywanie niespójnych danych klientów i zamówień.
 
-## 23. Technology Exclusion List – technologie wykluczone z MVP
+## 22. Technology Exclusion List – technologie wykluczone z MVP
 
 | Technologia | Powód wykluczenia |
 |---|---|
@@ -806,7 +738,7 @@ Dług technologiczny powstaje wtedy, gdy decyzje przyspieszające budowę aplika
 
 Głównym celem jest zachowanie możliwie prostego stosu technologicznego, bez wdrażania narzędzi, których ArtFlow nie potrzebuje na obecnym etapie.
 
-## 24. Proof of Concept – weryfikacja wyboru technologii
+## 23. Proof of Concept – weryfikacja wyboru technologii
 
 Przed rozpoczęciem właściwego programowania warto przygotować niewielki Proof of Concept (PoC), czyli prototyp techniczny potwierdzający możliwość połączenia najważniejszych technologii.
 
@@ -826,7 +758,7 @@ Czas PoC powinien zostać zaliczony do wcześniejszego budżetu implementacji MV
 
 PoC można uznać za udany, jeżeli użytkownik jest w stanie samodzielnie założyć konto, utworzyć zamówienie, dodać zdjęcie i uzyskać dostęp do własnych danych w aplikacji działającej online.
 
-## 25. Technical Readiness Checklist – lista kontrolna
+## 24. Technical Readiness Checklist – lista kontrolna
 
 - [x] Określenie wymagań technologicznych
 - [x] Wybór architektury aplikacji
@@ -849,7 +781,7 @@ PoC można uznać za udany, jeżeli użytkownik jest w stanie samodzielnie zało
 - [ ] Potwierdzenie kosztów rzeczywistego zużycia
 - [ ] Wdrożenie aplikacji
 
-## 26. Podsumowanie Tech Stack Audit
+## 25. Podsumowanie Tech Stack Audit
 
 | Obszar | Wybrane rozwiązanie |
 |---|---|
@@ -866,7 +798,6 @@ PoC można uznać za udany, jeżeli użytkownik jest w stanie samodzielnie zało
 | Subskrypcje | Stripe Checkout + Billing |
 | Hosting | Vercel |
 | Wiadomości e-mail | Resend |
-| AI | OpenAI API – agent wspierający tworzenie zamówień |
 | Kontrola wersji | Git / GitHub |
 | Zarządzanie zadaniami | GitHub Issues |
 | CI/CD | GitHub Actions i Vercel |
@@ -876,7 +807,7 @@ PoC można uznać za udany, jeżeli użytkownik jest w stanie samodzielnie zało
 | Budżet infrastruktury komercyjnej | Około 220 zł/mies., bez kosztów AI |
 | Szacowany czas PoC | 12 h |
 
-## 27. Wnioski końcowe
+## 26. Wnioski końcowe
 
 Przeprowadzona analiza Tech Stack Audit wskazuje, że najbardziej odpowiednim stosem technologicznym dla ArtFlow jest połączenie Next.js, TypeScript oraz Supabase, uzupełnione o gotowe rozwiązania do obsługi subskrypcji, wysyłania wiadomości elektronicznych i wdrażania aplikacji.
 
