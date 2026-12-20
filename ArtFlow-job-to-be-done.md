@@ -278,11 +278,6 @@ ArtFlow powinien być wyspecjalizowanym systemem zarządzania zamówieniami dla 
 **Propozycja wartości (Value Proposition):**
 
 > ArtFlow pomaga malarzom tworzącym obrazy na indywidualne zamówienie sprawnie zarządzać klientami i zleceniami, dzięki czemu mogą mniej czasu poświęcać na organizację, a więcej na malowanie.
-
----
-
-**Podstawa metodyczna:** [Job to Be Done – SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/blob/main/.agents/skills/saas-architect/references/job-to-be-done.md).
-
 Analiza zawiera dodatkowo Forces of Progress, punktację możliwości biznesowych i wstępną klasyfikację MoSCoW. Oceny, mierniki i przypadki użycia pozostają hipotezami do zweryfikowania. Repozytorium metodyczne nie zostało ponownie sprawdzone przy tworzeniu pliku.
 
 **Kolejny etap: MVP Scoping** – szczegółowe określenie minimalnego zakresu produktu realizującego główne zadanie użytkownika.
