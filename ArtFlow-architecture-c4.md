@@ -359,7 +359,6 @@ Wartości liczbowe w dokumentach produktowych, np. dodanie zamówienia w mniej n
 - Zdjęcia referencyjne wymagają osobnego planu kopii i retencji, ponieważ backup bazy nie obejmuje zawartości Storage.
 - Limity Free/Starter muszą być spójne między interfejsem, logiką serwera i regułami bazy; dokładna polityka zachowania po przekroczeniu/obniżeniu planu pozostaje decyzją produktową.
 - Płatności, ceny, wymogi podatkowe i dokumenty prawne wymagają weryfikacji przed komercyjnym uruchomieniem.
-- Nie potwierdzono jeszcze, czy użytkownicy rzeczywiście mają wystarczająco częsty problem i gotowość do zapłaty; architektura nie powinna wyprzedzać tej walidacji.
 
 ## 12. Decyzje architektoniczne i kwestie otwarte
 
@@ -392,12 +391,3 @@ Diagramy zostały sprawdzone względem granic odpowiedzialności przedstawionych
 5. **Przepływ plików:** diagramy przypisują pliki do Supabase Storage, a metadane do PostgreSQL; opis wymaga prywatnego dostępu i kontroli właściciela.
 6. **Uwierzytelnianie i dane:** Supabase Auth obsługuje tożsamość, a PostgreSQL/RLS egzekwuje izolację rekordów, zgodnie z opisem kontenerów i bezpieczeństwa.
 7. **Brak zakresu dodatkowego:** żaden diagram nie wprowadza portalu klienta, integracji społecznościowych, AI, kolejek, mikroserwisów ani niezależnego systemu raportowego.
-
-## 14. Źródła projektowe
-
-- [README.md](README.md) – opis produktu i przepływu zamówienia.
-- [ArtFlow-mvp-scoping.md](ArtFlow-mvp-scoping.md) – zakres MVP, statusy, model danych, limity i funkcje wykluczone.
-- [ArtFlow-tech-stack-audit.md](ArtFlow-tech-stack-audit.md) – rekomendowany stos, architektura, RLS, Storage, Stripe i testowanie.
-- [ArtFlow-resource-analysis.md](ArtFlow-resource-analysis.md) – założenia jednoosobowej realizacji i budżetu.
-- [ArtFlow-monetization-strategy.md](ArtFlow-monetization-strategy.md) – pakiety i hipotezy cenowe.
-- [ArtFlow-kill-the-idea.md](ArtFlow-kill-the-idea.md) – ryzyka rynkowe i potrzeba walidacji przed pełną budową.
