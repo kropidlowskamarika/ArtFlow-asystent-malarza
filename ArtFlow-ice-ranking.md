@@ -1,19 +1,5 @@
 # ICE Ranking – ArtFlow: asystent malarza
 
-## Cel analizy
-
-ICE Ranking służy do wstępnej oceny pomysłu ArtFlow pod kątem trzech kryteriów:
-
-- **Impact (wpływ)** – potencjalna wartość rozwiązania dla grupy docelowej.
-- **Confidence (pewność)** – poziom pewności, że przyjęte założenia i przewidywane korzyści są trafne.
-- **Ease (łatwość realizacji)** – szacunkowa łatwość wdrożenia rozwiązania, szczególnie w formie MVP.
-
-W analizie przyjęto skalę od 1 do 10, gdzie 10 oznacza najwyższą ocenę. Wynik obliczany jest według wzoru:
-
-**ICE = Impact × Confidence × Ease / 10**
-
-Maksymalny wynik wynosi 100 punktów.
-
 ## Charakterystyka pomysłu
 
 ArtFlow to aplikacja internetowa przeznaczona dla malarzy tworzących obrazy na indywidualne zamówienie. Jej głównym zadaniem jest uporządkowanie procesu obsługi zamówień – od pierwszego kontaktu z klientem, przez ustalenie szczegółów i wycenę, aż po realizację oraz przekazanie gotowego obrazu.
