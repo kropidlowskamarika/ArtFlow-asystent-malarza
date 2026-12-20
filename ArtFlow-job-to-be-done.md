@@ -274,10 +274,3 @@ Udostępnienie prostego prototypu 5 malarzom i poproszenie ich o wprowadzenie rz
 Analiza Jobs to Be Done wskazuje, że głównym zadaniem ArtFlow powinno być usprawnienie procesu obsługi indywidualnych zamówień na obrazy – od pierwszego kontaktu z klientem aż do zakończenia realizacji. Najważniejszą wartością aplikacji nie jest samo przechowywanie informacji, lecz ograniczenie czasu poświęcanego na czynności organizacyjne, zmniejszenie ryzyka popełniania błędów oraz umożliwienie malarzom skoncentrowania się na działalności artystycznej.
 
 ArtFlow powinien być wyspecjalizowanym systemem zarządzania zamówieniami dla malarzy tradycyjnych, a nie rozbudowanym systemem CRM przeznaczonym dla wszystkich artystów.
-
-**Propozycja wartości (Value Proposition):**
-
-> ArtFlow pomaga malarzom tworzącym obrazy na indywidualne zamówienie sprawnie zarządzać klientami i zleceniami, dzięki czemu mogą mniej czasu poświęcać na organizację, a więcej na malowanie.
-Analiza zawiera dodatkowo Forces of Progress, punktację możliwości biznesowych i wstępną klasyfikację MoSCoW. Oceny, mierniki i przypadki użycia pozostają hipotezami do zweryfikowania. Repozytorium metodyczne nie zostało ponownie sprawdzone przy tworzeniu pliku.
-
-**Kolejny etap: MVP Scoping** – szczegółowe określenie minimalnego zakresu produktu realizującego główne zadanie użytkownika.
