@@ -475,7 +475,7 @@ Poniższa punktacja jest wstępną oceną ekspercką przygotowaną na potrzeby A
 
 **Średnia ocena wykonalności: 65 / 8 = 8,13/10 (po zaokrągleniu) – wysoka wykonalność warunkowa.**
 
-ArtFlow jest projektem o stosunkowo wysokiej potencjalnej wykonalności ze względu na dostępność technologii, ograniczony zakres MVP, możliwość wykorzystania gotowej infrastruktury oraz znajomość grupy docelowej przez twórcę.
+ArtFlow jest projektem o stosunkowo wysokiej potencjalnej wykonalności ze względu na dostępność technologii, ograniczony zakres MVP oraz możliwość wykorzystania gotowej infrastruktury.
 
 Ocena nie stanowi jednak potwierdzenia dostępności budżetu ani kompetencji technicznych. Wymaga zweryfikowania po ustaleniu rzeczywistego czasu i zasobów, którymi dysponuje twórczyni.
 
@@ -514,14 +514,13 @@ Ocena nie stanowi jednak potwierdzenia dostępności budżetu ani kompetencji te
 | Podstawowy czas utrzymania | 10 h miesięcznie |
 | Utrzymanie, rozwój i marketing | 20–30 h miesięcznie |
 | Najważniejszy zasób | Czas i kompetencje twórcy |
-| Przewaga twórcy | Znajomość środowiska artystycznego |
 | Ocena wykonalności | 8,13/10 – warunkowa |
 
 ## 23. Wnioski końcowe
 
 Analiza Resource Analysis wskazuje, że ArtFlow jest projektem potencjalnie możliwym do zrealizowania przez jednego programistę, bez konieczności zatrudniania dodatkowego zespołu i ponoszenia wysokich początkowych kosztów finansowych. Wykorzystanie gotowych bibliotek programistycznych, zarządzanych usług infrastrukturalnych oraz ograniczenie zakresu MVP pozwalają zmniejszyć zarówno nakład pracy, jak i złożoność techniczną aplikacji.
 
-Najważniejszą przewagą projektu jest znajomość specyfiki działalności artystycznej przez jego twórcę, co może ułatwić identyfikację rzeczywistych potrzeb użytkowników oraz pozyskanie pierwszych testerów.
+Najważniejszą przewagą projektu jest znajomość 
 
 Największym wyzwaniem pozostaje natomiast odpowiednie zarządzanie czasem, zdobycie niezbędnych kompetencji technicznych i pogodzenie procesu tworzenia aplikacji z jej walidacją oraz późniejszym utrzymaniem.
 
