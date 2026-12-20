@@ -4,20 +4,6 @@ Malarze przyjmujący zamówienia często kontaktują się z klientami za pośred
 
 Te informacje mogą być rozproszone w wielu wiadomościach i notatkach, co utrudnia ich późniejsze odnalezienie oraz kontrolowanie realizacji poszczególnych zleceń. ArtFlow ma zebrać w jednym miejscu informacje o kliencie, szczegóły zamówienia i aktualny etap jego wykonania.
 
-## 🚩 RED FLAGS — krytyczne niewiadome
-
-Poniższe punkty są ryzykami do zweryfikowania, a nie potwierdzonymi dowodami braku popytu.
-
-- **Niepotwierdzona gotowość do zapłaty:** wygoda organizacji zamówień nie musi wystarczyć, by malarze płacili za osobne narzędzie.
-- **Łatwe zastąpienie innymi narzędziami:** podstawowy zakres — klient, szczegóły zamówienia i etap realizacji — można też prowadzić w arkuszu, kalendarzu lub notatniku. ArtFlow musi pokazać, dlaczego warto przenieść tam swoją pracę.
-- **Nieznana częstotliwość problemu:** jeśli malarz ma niewiele zamówień albo obecny sposób organizacji mu wystarcza, może rzadko korzystać z aplikacji.
-
-## Werdykt: 🟡 **PROCEED WITH CAUTION**
-
-**Nie porzucałbym pomysłu, ale nie zaczynałbym jeszcze budowy pełnej aplikacji.** Problem jest wiarygodny: informacje o zamówieniach rozproszone między wiadomościami i notatkami mogą utrudniać pilnowanie ustaleń oraz terminów. Z dostępnego opisu nie wynika jednak, jak często ten problem występuje ani czy artyści zapłacą za osobne narzędzie.
-
-To wstępna ocena na podstawie opisu ArtFlow, a nie badanie rynku. Nie ma jeszcze wyników rozmów z malarzami, danych o skali segmentu ani potwierdzonej gotowości do zapłaty.
-
 ## Pięć filtrów
 
 | Filtr | Ocena | Dlaczego |
@@ -36,6 +22,14 @@ To wstępna ocena na podstawie opisu ArtFlow, a nie badanie rynku. Nie ma jeszcz
 - **Rozrost produktu:** portal klienta, faktury, płatności, automatyczne wiadomości czy rozbudowany CRM mogą zamienić prosty organizer w duży projekt, zanim zostanie potwierdzony podstawowy popyt.
 - **Prywatność zdjęć i danych klientów:** aplikacja może przechowywać dane kontaktowe i referencje obrazów, więc bezpieczeństwo i jasne zasady przetwarzania danych nie mogą być dodatkiem na później.
 
+## 🚩 RED FLAGS — krytyczne niewiadome
+
+Poniższe punkty są ryzykami do zweryfikowania, a nie potwierdzonymi dowodami braku popytu.
+
+- **Niepotwierdzona gotowość do zapłaty:** wygoda organizacji zamówień nie musi wystarczyć, by malarze płacili za osobne narzędzie.
+- **Łatwe zastąpienie innymi narzędziami:** podstawowy zakres — klient, szczegóły zamówienia i etap realizacji — można też prowadzić w arkuszu, kalendarzu lub notatniku. ArtFlow musi pokazać, dlaczego warto przenieść tam swoją pracę.
+- **Nieznana częstotliwość problemu:** jeśli malarz ma niewiele zamówień albo obecny sposób organizacji mu wystarcza, może rzadko korzystać z aplikacji.
+
 ## 💀 Scenariusz porażki
 
 Po kilku miesiącach powstaje estetyczny panel, ale artyści nie przenoszą do niego zleceń, bo wiadomości i notatki „wystarczają”. Osoby testujące chwalą pomysł, lecz nie płacą lub logują się sporadycznie. Żeby zwiększyć użycie, zakres rośnie o kolejne funkcje, a pozyskiwanie użytkowników pozostaje ręczne. Projekt pochłania czas, zanim potwierdzi się, że problem jest częsty i kosztowny.
@@ -47,4 +41,8 @@ Po kilku miesiącach powstaje estetyczny panel, ale artyści nie przenoszą do n
 3. Zdobądź kilku artystów gotowych użyć go przy prawdziwych zamówieniach. Najmocniejszym sygnałem będzie nie sama pochwała, lecz regularne użycie i deklaracja płatności.
 4. Sprawdź, czy wspólny, ogólny zakres — dane klienta, zamówienie i etap wykonania — wystarcza artystom różnych specjalizacji. Nie dodawaj rozbudowanych funkcji, dopóki rozmowy nie pokażą konkretnej potrzeby.
 
-**Decyzja:** żółte światło — warto walidować, ale kluczowym testem jest to, czy aktywni malarze mają dość częstych zamówień i strat organizacyjnych, by zmienić obecny sposób pracy. Ile zamówień miesięcznie mają artyści, do których możesz dotrzeć, i jak dziś je organizują?
+## Werdykt: 🟡 **PROCEED WITH CAUTION**
+
+**Nie porzucałbym pomysłu, ale nie zaczynałbym jeszcze budowy pełnej aplikacji.** Problem jest wiarygodny: informacje o zamówieniach rozproszone między wiadomościami i notatkami mogą utrudniać pilnowanie ustaleń oraz terminów. Z dostępnego opisu nie wynika jednak, jak często ten problem występuje ani czy artyści zapłacą za osobne narzędzie.
+
+Kluczowym testem jest to, czy aktywni malarze mają dość częstych zamówień i strat organizacyjnych, by zmienić obecny sposób pracy. Ile zamówień miesięcznie mają artyści, do których możesz dotrzeć, i jak dziś je organizują?
