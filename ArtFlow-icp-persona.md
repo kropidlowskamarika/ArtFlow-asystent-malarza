@@ -170,10 +170,3 @@ Przedstawiony profil klienta i persona stanowią hipotezy wymagające weryfikacj
 4.  Czy chcieliby korzystać z osobnej aplikacji do zarządzania zamówieniami?
 5.  Które funkcjonalności byłyby dla nich najważniejsze?
 6.  Czy byliby skłonni zapłacić za korzystanie z ArtFlow?
-
-## 7. Materiały odniesienia
-
--   [Repozytorium projektu ArtFlow](https://github.com/kropidlowskamarika/ArtFlow-asystent-malarza/tree/main)
--   [Metodyka SaaS Architect](https://github.com/krzysztofsaja/architekt-biznesu-saas/tree/main/.agents/skills/saas-architect/references)
-
-Dokument odtwarza wcześniejszą analizę. Repozytoria nie zostały ponownie zweryfikowane podczas przygotowywania pliku.
