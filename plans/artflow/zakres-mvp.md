@@ -49,10 +49,9 @@ Nazwy i przejścia należy potwierdzić z artystami. Nie każdy malarz używa za
 
 - imię lub nazwa klienta;
 - e-mail lub telefon — wystarczy co najmniej jeden kanał kontaktu;
+- adres do wysyłki;
 - notatka opcjonalna;
 - data utworzenia i powiązane zamówienia.
-
-Nie zbierać dodatkowych danych kontaktowych „na zapas”. Usunięcie klienta powiązanego z historią zamówień wymaga decyzji produktowej: proponowane zachowanie to archiwizacja/anonymizacja zamiast automatycznego usuwania historii.
 
 ### Zamówienie
 
@@ -105,34 +104,6 @@ Proponowany widok początkowy:
 - zaawansowany CRM, raporty i eksporty;
 - rozbudowany dziennik audytowy.
 
-Pilotaż należy jednak realnie opłacić, jeśli testuje gotowość do płacenia. Można obsłużyć płatność ręcznie lub linkiem płatniczym; integracja billingowa nie musi powstać przed walidacją.
+## 7. Kryteria walidacji MVP
 
-## 7. Bezpieczeństwo i prywatność — wymagania bazowe
-
-ArtFlow przechowuje dane kontaktowe i potencjalnie prywatne zdjęcia referencyjne. Minimalne wymagania nie są funkcjami „na później”:
-
-- serwer musi sprawdzać, czy użytkownik ma dostęp do danego klienta, zamówienia i pliku — samo ukrycie elementu w interfejsie nie wystarcza;
-- pliki muszą być prywatne i dostępne wyłącznie uprawnionemu artyście;
-- trzeba określić limity i obsługiwane formaty plików;
-- użytkownik powinien móc usunąć załącznik oraz zamknąć konto i usunąć lub wyeksportować swoje dane;
-- należy jasno opisać przechowywanie i wykorzystanie zdjęć; nie używać ich do trenowania modeli bez odrębnej, świadomej zgody.
-
-Przed publicznym uruchomieniem należy zweryfikować obowiązki prawne dla wybranego rynku i modelu przetwarzania danych.
-
-## 8. Kryteria walidacji MVP
-
-Proponowane progi są kryteriami eksperymentu, nie danymi rynkowymi:
-
-- 5 artystów prowadzi w pilotażu rzeczywiste zamówienia przez 4 tygodnie;
-- każdy uczestnik potrafi utworzyć zamówienie bez pomocy po krótkim onboardingu;
-- uczestnicy wracają, aktualizują statusy lub terminy i nie prowadzą równoległego „źródła prawdy” w arkuszu;
-- przynajmniej część uczestników płaci za dalsze używanie po pilotażu;
-- zbieramy konkretne powody, dla których uczestnicy nadal używają lub porzucają produkt.
-
-Mierzyć: czas od logowania do pierwszego zapisanego zamówienia, liczbę aktywnych zamówień na artystę, powroty w kolejnych tygodniach, użycie widoku terminów, liczbę problemów przy dodawaniu danych oraz konwersję pilotażu na płatne używanie. Nie optymalizować jeszcze wskaźników wzrostu ani rozbudowanych statystyk.
-
-## 9. Decyzja
-
-Siedem modułów opisuje sensowną wizję produktu, ale razem stanowią więcej niż minimalny test. Pierwszą wersję należy organizować wokół jednego zadania: **wprowadzić prawdziwe zamówienie i bez wysiłku kontrolować jego status oraz termin**. Konto i izolacja danych są warunkiem bezpiecznego pilotażu; dashboard, klienci, notatki i podstawowe przypomnienia mają wspierać to zadanie, nie rozrastać się w osobne produkty.
-
-Przed implementacją trzeba potwierdzić w rozmowach, czy zdjęcia referencyjne, zaliczki oraz akceptacja etapów są częstym i istotnym elementem pracy badanej grupy. Jeśli nie, odłożyć odpowiadające im pola lub funkcje.
+## 8. Decyzja
