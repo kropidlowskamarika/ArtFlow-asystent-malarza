@@ -20,7 +20,6 @@ Te informacje mogą być rozproszone w wielu wiadomościach i notatkach, co utru
 - **Brak potwierdzonej skłonności do zapłaty:** wygoda nie oznacza jeszcze gotowości do płacenia, zwłaszcza gdy alternatywą jest darmowy lub już znany sposób pracy.
 - **Uniwersalny zakres wymaga walidacji:** prosty zestaw informacji o kliencie, zamówieniu i etapie realizacji może pasować malarzom różnych specjalizacji. Warto sprawdzić, czy wystarcza im w codziennej pracy, bez dodawania funkcji specyficznych dla każdego rodzaju malarstwa.
 - **Rozrost produktu:** portal klienta, faktury, płatności, automatyczne wiadomości czy rozbudowany CRM mogą zamienić prosty organizer w duży projekt, zanim zostanie potwierdzony podstawowy popyt.
-- **Prywatność zdjęć i danych klientów:** aplikacja może przechowywać dane kontaktowe i referencje obrazów, więc bezpieczeństwo i jasne zasady przetwarzania danych nie mogą być dodatkiem na później.
 
 ## 🚩 RED FLAGS — krytyczne niewiadome
 
