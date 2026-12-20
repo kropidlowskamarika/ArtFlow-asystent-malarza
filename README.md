@@ -1,6 +1,4 @@
-# ArtFlow
-
-## Platforma internetowa do zarządzania indywidualnymi zamówieniami na obrazy
+# ArtFlow - Platforma internetowa do zarządzania indywidualnymi zamówieniami na obrazy
 
 ## 1. Czym będzie ArtFlow?
 
